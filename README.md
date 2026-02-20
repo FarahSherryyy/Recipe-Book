@@ -8,7 +8,10 @@ A single-file React Recipe Management System with in-memory state, built with Re
 - **Status tags**: ⭐ Favorite, 👀 To Try, ✅ Made Before (one-click cycle)
 - **Search & filter**: By name, ingredient, cuisine; filter by status; max prep time slider
 - **Multi-user**: Switch between Alice, Bob, Charlie; each has their own collection; share recipes to Community
-- **UI**: Dark mode, card grid, modals, sidebar filters, toasts, tabs (My Recipes | Shared | Community), color-coded cuisines, mobile responsive
+- **Recipe rating & reviews**: Star rating (1–5) and text reviews on each recipe; average rating and review count on cards and in the detail modal; users cannot review their own recipes
+- **Shopping list generator**: Select recipes via checkboxes on cards, then generate a combined, deduplicated shopping list in a modal; check off items as you shop; Clear list and Copy to clipboard
+- **Weekly meal planner**: Meal Planner tab with a Mon–Sun grid and Breakfast / Lunch / Dinner slots; add recipes from your collection via a searchable picker; per-user plans; remove with ×
+- **UI**: Dark mode, card grid, modals, sidebar filters, toasts, tabs (My Recipes | Shared | Community | Meal Planner), color-coded cuisines, mobile responsive
 
 ## Setup
 
